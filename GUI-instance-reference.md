@@ -8,7 +8,7 @@ The AddElement method adds a new root node to the GUI. `elem` must be a Layout e
 The GetElementById method searches the entire GUI for an element with the specified ID, and returns it. Returns nil if no element is found.<br>
 
 **Gui:Render() -> nil**<br>
-Renders the GUI for one frame. Must be called one every frame, so should be placed in `OnWorldPostUpdate`<br>
+Renders the GUI for one frame. Must be called once every frame, so should be placed in `OnWorldPostUpdate`<br>
 
 **Gui:Destroy() -> nil**<br>
 Deletes the gui instance.<br>
