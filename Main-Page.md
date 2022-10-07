@@ -36,14 +36,14 @@ The GUI state allows for easier manipulation of element config by allowing eleme
 ### Binding an element property to GUI state or to a global value.
 This code binds the text in an element to GUI state, allowing any element in the GUI to access and change it, and binds the drawBorder value to a global value..
 ```lua
-   Gui.state.textGUIState = "Some text."
-   local layout = gusgui.Elements.HLayout()
-   Gui:AddElement(layout)
-   layout:AddChild(gusgui.Elements.Text({
-      -- Any other element can change the value easily by editing the GUI state.
-      value = Gui:StateValue("textGUIState"),
-      -- Any code in your mod can change this value with GlobalsSetValue()
-      drawBorder = Gui:GlobalValue("draw_gui_border")
+Gui.state.textGUIState = "Some text."
+local layout = gusgui.Elements.HLayout()
+Gui:AddElement(layout)
+layout:AddChild(gusgui.Elements.Text({
+   -- Any other element can change the value easily by editing the GUI state.
+   value = Gui:StateValue("textGUIState"),
+   -- Any code in your mod can change this value with GlobalsSetValue()
+   drawBorder = Gui:GlobalValue("draw_gui_border")
    }))
 ```
 ### Using LayoutForEach and GUI state to generate a dynamic list of objectives.
@@ -55,7 +55,6 @@ Gui.state.objectives = {
     "Objective 2",
     "Objective 3",
     "Objective 4",
-
 }
 local objectiveLayout = gusgui.Elements.VLayoutForEach({
    -- Run a creation function for each item in the objectives state.
