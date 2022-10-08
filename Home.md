@@ -34,7 +34,7 @@ layout:AddChild(gusgui.Elements.Text({
 ## Using GUI state
 The GUI state allows for easier manipulation of element config by allowing elements to dynamically change config based on data in the Gui.state table, as well as other sources, such as globals.
 ### Binding an element property to GUI state or to a global value.
-This code binds the text in an element to GUI state, allowing any element in the GUI to access and change it, and binds the drawBorder value to a global value..
+This code binds the text in an element to GUI state, allowing any element in the GUI to access and change it, and binds the drawBorder value to a global value.
 ```lua
 Gui.state.textGUIState = "Some text."
 local layout = gusgui.Elements.HLayout()
