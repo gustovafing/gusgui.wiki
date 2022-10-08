@@ -43,7 +43,7 @@ layout:AddChild(gusgui.Elements.Text({
 <img width="367" alt="image" src="https://user-images.githubusercontent.com/77560533/194572441-fd840754-cb70-4b06-b8cb-1a0449c152f0.png">
 
 ## Using GUI state
-The GUI state allows for easier manipulation of element config by allowing elements to dynamically change config based on data in the Gui.state table, as well as other sources, such as globals.
+The GUI state allows for easier manipulation of element config by allowing elements to dynamically change config based on data in the Gui.state table, as well as other sources. Current supported sources are the `Gui.state` table, the Globals API, and screen width/height. The functions to get these bindings are methods of each gusgui instance, and are listed on the [GUSGUI instance reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-instance-reference) page.
 ### Binding an element property to GUI state or to a global value.
 This code binds the text in an element to GUI state, allowing any element in the GUI to access and change it, and binds the drawBorder value to a global value.
 ```lua
@@ -58,7 +58,7 @@ layout:AddChild(gusgui.Elements.Text({
    }))
 ```
 ### Using LayoutForEach and GUI state to generate a dynamic list of objectives.
-This code shows how an objective system could be created using GUI state:
+This code shows how a simple objective system could be created using GUI state:
 ```lua
 
 Gui.state.objectives = {
