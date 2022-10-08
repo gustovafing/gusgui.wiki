@@ -65,7 +65,7 @@ Deletes the element.
 Starts rendering the element. **There are almost no reasons to manually call this, unless you are implementing a custom `Gui:Render` function**
 #### GuiElement:Draw() -> nil
 Starts rendering the inner content of the element. **There are almost no reasons to manually call this, as `GuiElement:Render()` runs this.**
-#### GuiElement:GetElementSize() -> {baseW: number, baseW: number, width: number, height: number, paddingW: number, paddingH: number, offsetX: number, offsetY: number}
+#### GuiElement:GetElementSize() -> {baseW: number, baseH: number, width: number, height: number, paddingW: number, paddingH: number, offsetX: number, offsetY: number}
 Returns the calculated size of the element.<br> All values except for width and height aren't very useful, as they are only needed for internal calculations.<br>
 Width and height does not include margins.
 ## Properties
