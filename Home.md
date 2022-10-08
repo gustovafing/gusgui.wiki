@@ -17,17 +17,23 @@ Each GUI instance can have multiple trees of elements. The root nodes of GUI tre
 The following code displays text in the top left of the screen:
 ```lua
 Gui:AddElement(gusgui.Elements.VLayout({
+    id = "TextContainer"
     margin = { top = 50, left = 50 },
     children = {gusgui.Elements.Text({
+        id = "SomeText"
         value = "Hello, World!",
         drawBorder = true,
         drawBackground = true
     })}
 }))
 -- Could also be written as:
-local layout = gusgui.Elements.VLayout({margin = { top = 50, left = 50 }})
+local layout = gusgui.Elements.VLayout({
+    margin = { top = 50, left = 50 }
+    id = "TextContainer",
+})
 Gui:AddElement(layout)
 layout:AddChild(gusgui.Elements.Text({
+   id = "SomeText"
    value = "Hello, World!",
    drawBorder = true,
    drawBackground = true,
