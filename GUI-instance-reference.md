@@ -35,7 +35,7 @@ A table containing the tree of all elements in the GUI. Can be read directly, bu
 **Gui.state: table**<br>
 The current GUI state. Can be edited directly.<br>
 **Gui.ids: table**<br>
-An array of the current registered element IDs. Used to prevent ID conflicts. Can be read to check that an element with a specific ID doesn't already exist. Should not be edited.<br>
+An table containing the current registered element IDs. Used to prevent ID conflicts. Can be read to check that an element with a specific ID doesn't already exist. `Gui.ids["ID THAT ALREADY EXISTS"] == true`, while `Gui.ids["ID THAT DOESN'T EXIST"] == nil`. Should not be edited.<br>
 **Gui.guiobj: Noita GUI object**<br>
 The GUI object used for rendering with the Noita GUI API. Should not be edited.<br>
 **Gui.framenum: number**<br>
