@@ -13,7 +13,7 @@ function OnWorldPostUpdate()
 end
 ```
 ## Adding elements to a GUI
-Each GUI instance can have multiple trees of elements. The root nodes of GUI trees must be a layout element.
+Each GUI instance can have multiple trees of elements. The root nodes of GUI trees must be a layout element.<br> To create an element, call its constructor function. The Element constructors are in `gusgui.Elements`.
 The following code displays text in the top left of the screen:
 ```lua
 Gui:AddElement(gusgui.Elements.VLayout({
