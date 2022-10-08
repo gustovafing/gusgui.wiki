@@ -75,7 +75,7 @@ If style is "text" then the checkbox is rendered as `[*]` and `[ ]`. If style is
 Displays a ProgressBar / HealthBar
 ### Config options
 #### width - number
-The width of the ProgressBar. Default value is 50.**NOTE: Actual width is `width + 2`.**<br>
+The width of the ProgressBar. Default value is 50. **NOTE: Actual width is `width + 2`.**<br>
 #### height - number
 The height of the ProgressBar. Default value is 10. **NOTE: Actual height is `height + 2`.**<br>
 #### value - number
