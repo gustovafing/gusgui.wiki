@@ -1,4 +1,5 @@
 **This page lists all available GUSGUI elements, and lists their methods and config options.**<br>
+**All elements contain the methods, config options and properties listed in [GUSGUI element reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-element-reference).**<br>
 Config options marked as [no state] cannot be given state values, and must be set with a predefined value.
 ## (V/H)Layout
 The Layout elements are the only elements that allow children, and are the primary element used to structure your GUI. VLayout elements organise children vertically, while HLayout elements organise children horizontally.<br>
