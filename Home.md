@@ -2,7 +2,7 @@
 
 **[GUSGUI instance reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-instance-reference)** lists the methods and properties of a GUI instance.<br>
 **[GUSGUI element list](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-element-list)** lists the different types of GUI elements.<br>
-**[GUSGUI element reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-element-reference")** lists the methods, properties, and config options available on all element types.<br>
+**[GUSGUI element reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-element-reference)** lists the methods, properties, and config options available on all element types.<br>
 ## Creating an empty GUSGUI instance
 To create a new GUI instance, import gusgui and run `gusgui.Create()`. `gusgui.Create()` returns a **[GUSGUI instance](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-instance-reference)**. The `Gui:Render()` function must be called once per frame, so should be placed in the `OnWorldPostUpdate` function.
  ```lua
