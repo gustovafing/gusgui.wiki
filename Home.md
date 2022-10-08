@@ -1,1 +1,73 @@
-Welcome to the gusgui wiki!
+**GUSGUI is a GUI framework for Noita, with properties and behaviors similar to HTML and CSS, and with rendering like the [CSS box model](https://www.geeksforgeeks.org/css-box-model/).**
+## Creating an empty GUI instance
+To create a new GUI instance, import gusgui and run `gusgui.Create()`. The `Gui:Render()` function must be called once per frame, so should be placed in the `OnWorldPostUpdate` function.
+ ```lua
+local gusgui = dofile_once("mods/MOD-ID/PATH-TO-GUSGUI/Gui.lua")
+local Gui = gusgui.Create()
+function OnWorldPostUpdate()
+    Gui:Render()
+end
+```
+## Adding elements to a GUI
+Each GUI instance can have multiple trees of elements. The root nodes of GUI trees must be a layout element.
+The following code displays text in the top left of the screen:
+```lua
+Gui:AddElement(gusgui.Elements.VLayout({
+    margin = { top = 50, left = 50 },
+    children = {gusgui.Elements.Text({
+        value = "Hello, World!",
+        drawBorder = true,
+        drawBackground = true
+    })}
+}))
+-- Could also be written as:
+local layout = gusgui.Elements.VLayout({margin = { top = 50, left = 50 }})
+Gui:AddElement(layout)
+layout:AddChild(gusgui.Elements.Text({
+   value = "Hello, World!",
+   drawBorder = true,
+   drawBackground = true,
+}))
+```
+<img width="367" alt="image" src="https://user-images.githubusercontent.com/77560533/194572441-fd840754-cb70-4b06-b8cb-1a0449c152f0.png">
+
+## Using GUI state
+The GUI state allows for easier manipulation of element config by allowing elements to dynamically change config based on data in the Gui.state table, as well as other sources, such as globals.
+### Binding an element property to GUI state or to a global value.
+This code binds the text in an element to GUI state, allowing any element in the GUI to access and change it, and binds the drawBorder value to a global value..
+```lua
+Gui.state.textGUIState = "Some text."
+local layout = gusgui.Elements.HLayout()
+Gui:AddElement(layout)
+layout:AddChild(gusgui.Elements.Text({
+   -- Any other element can change the value easily by editing the GUI state.
+   value = Gui:StateValue("textGUIState"),
+   -- Any code in your mod can change this value with GlobalsSetValue()
+   drawBorder = Gui:GlobalValue("draw_gui_border")
+   }))
+```
+### Using LayoutForEach and GUI state to generate a dynamic list of objectives.
+This code shows how an objective system could be created using GUI state:
+```lua
+
+Gui.state.objectives = {
+    "Objective 1",
+    "Objective 2",
+    "Objective 3",
+    "Objective 4",
+}
+local objectiveLayout = gusgui.Elements.VLayoutForEach({
+   -- Run a creation function for each item in the objectives state.
+   type = "foreach",
+   stateVal = "objectives",
+   -- Returns text elements with the content "Objective 1", "Objective 2", "Objective 3", "Objective 4"
+   func = function(objective)
+      return gusgui.Elements.Text({
+        value = objective,
+      })
+   end,
+   -- Read the objectives state and display new objectives every 10 frames. calculateEveryNFrames should be set higher when generating a large amount of 
+   -- elements, as calculating every frame may reduce performance.
+   calculateEveryNFrames = 10
+})
+```
