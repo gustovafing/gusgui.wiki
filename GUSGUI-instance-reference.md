@@ -1,4 +1,4 @@
-**A GUI instance is returned by `gusgui.Create()`, and contains methods and properties that affect the entire GUI.**
+**A GUSGUI instance is returned by `gusgui.Create()`, and contains methods and properties that affect the entire GUI.**
 
 ## Methods
 **Gui:AddElement(elem: GuiElement) -> GuiElement**<br>
