@@ -70,7 +70,7 @@ If the checkbox should initially be checked or unchecked.<br>
 #### onToggle - function(element, state) [no state]
 The function to be called when the checkbox is toggled. Is called with two args: The element, and GUI state.<br>
 #### style - [text | image]
-If style is "text" then the checkbox is rendered as `[*]` and `[ ]`. If style is text then the checkbox is rendered as a 9x9 image. Default value is image.
+If style is "text" then the checkbox is rendered as `[*]` and `[ ]`. If style is ”image” then the checkbox is rendered as a 9x9 image. Default value is image.
 ## ProgressBar
 Displays a ProgressBar / HealthBar
 ### Config options
