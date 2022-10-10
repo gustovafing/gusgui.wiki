@@ -55,7 +55,16 @@ Gui:RegisterConfigForClass("exampleClass", {drawBorder = true, drawBackground = 
 Use `Gui:GetElementById` to find an element with a specific ID.<br>
 Use `Gui:GetElementsByClass` returns an array of elements with a specific class.
 ## Using GUI state
-GUI state is one of the more powerful features of GUSGUI. The GUI state allows for easier manipulation of element config by allowing elements to dynamically change config based on data in the Gui.state table, as well as other sources. Current supported sources are the `Gui.state` table, the Globals API, and screen width/height. The functions to get these bindings are methods of each gusgui instance, and are listed on the [GUSGUI instance reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-instance-reference) page.
+GUI state is one of the more powerful features of GUSGUI. The GUI state allows for easier manipulation of element config by allowing elements to dynamically change config based on data in the Gui.state table, as well as other sources. Current supported sources are the `Gui.state` table, the Globals API, and screen width/height, as well as basic maths functions. The functions to get these bindings are methods of each gusgui instance, and are listed on the [GUSGUI instance reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-instance-reference) page.
+### List of state bindings
+- **Gui:StateValue(statePath: string)** - Binds a value to the `Gui.state` table. For example, statePath = "config/objectives/colour" would fetch `Gui.state.config.objectives.colour`
+- **Gui:GlobalValue(globalName: string)** - Binds a value to a global with GlobalsGetValue()
+- **Gui:ScreenWidth()** - Binds a value to the current screen width
+- **Gui:ScreenHeight()** - Binds a value to the current screen height
+- **Gui:StateAdd(a: StateTable | number, b: StateTable | number)** - Calculates `a + b`. For example: `Gui:StateAdd(Gui:StateValue("some_value"), 10)` 
+- **Gui:StateSubtract(a: StateTable | number, b: StateTable | number)** - Calculates `a - b`. For example: `Gui:StateSubtract(Gui:StateValue("some_value"), 10)`
+- **Gui:StateMultiply(a: StateTable | number, b: StateTable | number)** - Calculates `a * b`.
+- **Gui:StateDivide(a: StateTable | number, b: StateTable | number)** - Calculates `a / b`.
 ### Binding an element property to GUI state or to a global value.
 This code binds the text in an element to GUI state, allowing any element in the GUI to access and change it, and binds the drawBorder value to a global value.
 ```lua
