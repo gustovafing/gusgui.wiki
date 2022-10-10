@@ -97,3 +97,5 @@ local objectiveLayout = gusgui.Elements.VLayoutForEach({
    calculateEveryNFrames = 10
 })
 ```
+### Rendering custom borders and backgrounds
+NOT IMPLEMENTED YET
