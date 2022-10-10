@@ -9,6 +9,7 @@ To create a new GUI instance, import gusgui and run `gusgui.Create()`. `gusgui.C
 local gusgui = dofile_once("mods/MOD-ID/PATH-TO-GUSGUI/Gui.lua")
 local Gui = gusgui.Create()
 function OnWorldPostUpdate()
+    -- Put code that modifies data every frame BEFORE Gui:Render is called
     Gui:Render()
 end
 ```
@@ -21,7 +22,7 @@ Gui:AddElement(gusgui.Elements.VLayout({
     id = "TextContainer"
     margin = { top = 50, left = 50 },
     children = {gusgui.Elements.Text({
-        id = "SomeText"
+        id = "SomeText",
         value = "Hello, World!",
         drawBorder = true,
         drawBackground = true
@@ -54,18 +55,21 @@ Gui:RegisterConfigForClass("exampleClass", {drawBorder = true, drawBackground = 
 Use `Gui:GetElementById` to find an element with a specific ID.<br>
 Use `Gui:GetElementsByClass` returns an array of elements with a specific class.
 ## Using GUI state
-The GUI state allows for easier manipulation of element config by allowing elements to dynamically change config based on data in the Gui.state table, as well as other sources. Current supported sources are the `Gui.state` table, the Globals API, and screen width/height. The functions to get these bindings are methods of each gusgui instance, and are listed on the [GUSGUI instance reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-instance-reference) page.
+GUI state is one of the more powerful features of GUSGUI. The GUI state allows for easier manipulation of element config by allowing elements to dynamically change config based on data in the Gui.state table, as well as other sources. Current supported sources are the `Gui.state` table, the Globals API, and screen width/height. The functions to get these bindings are methods of each gusgui instance, and are listed on the [GUSGUI instance reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-instance-reference) page.
 ### Binding an element property to GUI state or to a global value.
 This code binds the text in an element to GUI state, allowing any element in the GUI to access and change it, and binds the drawBorder value to a global value.
 ```lua
 Gui.state.textGUIState = "Some text."
+Gui.state.some.subtables.drawBackground = true
 local layout = gusgui.Elements.HLayout()
 Gui:AddElement(layout)
 layout:AddChild(gusgui.Elements.Text({
    -- Any other element can change the value easily by editing the GUI state.
    value = Gui:StateValue("textGUIState"),
    -- Any code in your mod can change this value with GlobalsSetValue()
-   drawBorder = Gui:GlobalValue("draw_gui_border")
+   drawBorder = Gui:GlobalValue("draw_gui_border"),
+   -- Use slashes to access subtables in gui state.
+   drawBackground = Gui:StateValue("some/subtables/drawBackground")
    }))
 ```
 ### Using LayoutForEach and GUI state to generate a dynamic list of objectives.
