@@ -32,11 +32,13 @@ Default value is 0.
 Works when overrideWidth is set. Where to align the element within the overriden width. Setting it to 0 aligns left, 0.5 centres the element, and 1 aligns right. Must be between 0 and 1. Default value is 0.
 #### verticalAlign - number
 Works when overrideHeight is set. Where to align the element within the overriden height. Setting it to 0 aligns top, 0.5 centres the element, and 1 aligns bottom. Must be between 0 and 1. Default value is 0.
-#### margin - {top = number, left = number, bottom = number, right = number}
+#### margin - {top = number, left = number, bottom = number, right = number} | number
 Margin is a table that specifies the margins of the element. If a margin value is not set, it defaults to 0.<br>
+Setting margin as `margin = 5` is a shorthand for `margin = {top = 5, bottom = 5, left = 5, right = 5}`<br>
 Margin cannot be directly set to a state value, top/left/bottom/right must be set separately.
-#### padding - {top = number, left = number, bottom = number, right = number}
+#### padding - {top = number, left = number, bottom = number, right = number} | number
 Padding is a table that specifies the internal padding of the element. If a padding value is not set, it defaults to 0.<br>
+Setting padding as `padding = 5` is a shorthand for `padding = {top = 5, bottom = 5, left = 5, right = 5}`<br>
 Padding cannot be directly set to a state value, top/left/bottom/right must be set separately.
 #### colour - {number, number, number}
 Specify the colour for elements. Provided as an rgb value, such as `{255,255,255}`<br>
