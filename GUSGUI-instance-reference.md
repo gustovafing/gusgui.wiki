@@ -7,6 +7,12 @@ The AddElement method adds a new root node to the GUI. `elem` must be a Layout e
 #### Gui:GetElementById(id: string) -> GuiElement | nil
 The GetElementById method searches the entire GUI for an element with the specified ID, and returns it. Returns nil if no element is found.<br>
 
+#### Gui:GetElementsByClass(class: string) -> {GuiElement}
+The GetElementsByClass method searches the entire GUI for elements with the specified class, and returns them.<br>
+
+#### Gui:RegisterConfigForClass(class: string, config: configTable) -> nil
+Apply configuration options to all elements with a specific class.
+
 #### Gui:Render() -> nil
 Renders the GUI for one frame. Must be called once every frame, so should be placed in `OnWorldPostUpdate`<br>
 
