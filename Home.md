@@ -40,8 +40,19 @@ layout:AddChild(gusgui.Elements.Text({
    drawBackground = true,
 }))
 ```
-<img width="367" alt="image" src="https://user-images.githubusercontent.com/77560533/194572441-fd840754-cb70-4b06-b8cb-1a0449c152f0.png">
+<img width="367" alt="image" src="https://user-images.githubusercontent.com/77560533/194572441-fd840754-cb70-4b06-b8cb-1a0449c152f0.png">'
 
+## Element classes and IDs
+All elements have a comma-seperated list of classes, and a unique ID, similar to HTML/CSS. It is recommended that all elements have an ID, to allow usage of search and other functions.
+### Applying config to elements with a specific class
+Element classes operate sequentually, meaning that the last class in a list has the highest priority, and its declarations will override any previous config declarations by other classes. For example, if a text element has classes `redText, blueText`, then the text will be blue as `blueText` is the last class in the list.
+The following code shows applying config to elements with a specific class:
+```lua
+Gui:RegisterConfigForClass("exampleClass", {drawBorder = true, drawBackground = true})
+```
+### Searching for elements
+Use `Gui:GetElementById` to find an element with a specific ID.<br>
+Use `Gui:GetElementsByClass` returns an array of elements with a specific class.
 ## Using GUI state
 The GUI state allows for easier manipulation of element config by allowing elements to dynamically change config based on data in the Gui.state table, as well as other sources. Current supported sources are the `Gui.state` table, the Globals API, and screen width/height. The functions to get these bindings are methods of each gusgui instance, and are listed on the [GUSGUI instance reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-instance-reference) page.
 ### Binding an element property to GUI state or to a global value.
