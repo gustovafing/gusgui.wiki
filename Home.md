@@ -157,7 +157,7 @@ gusgui.Elements.HLayout({
         drawBackground = true,
         padding = 3,
         margin = {
-            left = Gui:StateMultiply(Gui:StateSubtract(Gui:ParentHeight("inner"), Gui:ElemHeight("total")), 0.5)
+            top = Gui:StateMultiply(Gui:StateSubtract(Gui:ParentHeight("inner"), Gui:ElemHeight("total")), 0.5)
         }
     })}
 })
