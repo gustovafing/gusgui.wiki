@@ -10,6 +10,9 @@ The init function returns an element, which can then be placed in the gui tree.
 The unique ID of the element.<br>
 **ID is not stored as `Element.config.id`, but is stored as `Element.id`**<br>
 **IMPORTANT: Setting an id is recommended for all elements as many functions, such as `RemoveChild`, search based on ID value.**
+#### class - string
+The classes the element has, as a comma-separated list.<br>
+**Class is not stored as `Element.config.class`, but is stored as `Element.class`**<br>
 #### drawBorder - boolean
 If the element should have a border drawn around it.
 Default value is false.
