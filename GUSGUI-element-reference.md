@@ -32,6 +32,8 @@ Default value is 0.
 Works when overrideWidth is set. Where to align the element within the overriden width. Setting it to 0 aligns left, 0.5 centres the element, and 1 aligns right. Must be between 0 and 1. Default value is 0.
 #### verticalAlign - number
 Works when overrideHeight is set. Where to align the element within the overriden height. Setting it to 0 aligns top, 0.5 centres the element, and 1 aligns bottom. Must be between 0 and 1. Default value is 0.
+#### overrideZ - number
+Set an explicit z-index for the element. Values greater than 100000000 will be rendered above the normal Noita GUI.
 #### margin - {top = number, left = number, bottom = number, right = number} | number
 Margin is a table that specifies the margins of the element. If a margin value is not set, it defaults to 0.<br>
 Setting margin as `margin = 5` is a shorthand for `margin = {top = 5, bottom = 5, left = 5, right = 5}`<br>
