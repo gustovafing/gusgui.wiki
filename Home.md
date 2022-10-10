@@ -126,3 +126,40 @@ local objectiveLayout = gusgui.Elements.VLayoutForEach({
 ### Manually setting an element's Z
 A GUI element's Z is calculated as `ElementDepthInTree * 10`. For example, the root node of a GUI would have a Z of 10, as it is 1 node deep in the GUI. A child of that root node would have a Z of 20, as it is 2 nodes deep in the tree.<br>
 To manually set an element's Z set the `Element.config.overrideZ` property. Values greater than 100000000 render above the Noita GUI. <br>
+### Centring an element in its parent horizontally.
+To centre an element in its parent, calculate the margin values using `ParentWidth` and `ElemWidth` state:
+```lua
+gusgui.Elements.VLayout({
+    drawBorder = true,
+    drawBackground = true,
+    overrideWidth = 100, -- This layout has a width of 50, so we want to centre its children.
+    children = {gusgui.Elements.Text({
+        value = "Some text",
+        drawBorder = true,
+        drawBackground = true,
+        padding = 3,
+        margin = {
+            left = Gui:StateMultiply(Gui:StateSubtract(Gui:ParentWidth("inner"), Gui:ElemWidth("total")), 0.5)
+        }
+    })}
+})
+```
+### Centring an element in its parent vertically.
+To centre an element in its parent, calculate the margin values using `ParentHeight` and `Height` state:
+```lua
+gusgui.Elements.HLayout({
+    drawBorder = true,
+    drawBackground = true,
+    overrideHeight = 100, -- This layout has a height of 50, so we want to centre its children.
+    children = {gusgui.Elements.Text({
+        value = "Some text",
+        drawBorder = true,
+        drawBackground = true,
+        padding = 3,
+        margin = {
+            left = Gui:StateMultiply(Gui:StateSubtract(Gui:ParentHeight("inner"), Gui:ElemHeight("total")), 0.5)
+        }
+    })}
+})
+```
+### Creating a dialogue box in the centre of the screen.
