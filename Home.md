@@ -122,5 +122,7 @@ local objectiveLayout = gusgui.Elements.VLayoutForEach({
    calculateEveryNFrames = 10
 })
 ```
-### Rendering custom borders and backgrounds
-NOT IMPLEMENTED YET
+## Advanced element layouting and positioning
+### Manually setting an element's Z
+A GUI element's Z is calculated as `ElementDepthInTree * 10`. For example, the root node of a GUI would have a Z of 10, as it is 1 node deep in the GUI. A child of that root node would have a Z of 20, as it is 2 nodes deep in the tree.<br>
+To manually set an element's Z set the `Element.config.overrideZ` property. Values greater than 100000000 render above the Noita GUI. <br>
