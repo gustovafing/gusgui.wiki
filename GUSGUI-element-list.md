@@ -9,7 +9,9 @@ The Layout elements are the only elements that allow children, and are the prima
 
 ![vlayout](https://user-images.githubusercontent.com/77560533/194681167-183234d5-6968-45e3-b83b-4aefe57b0ccb.png)<br>
 *Diagram of a VLayout.*<br>
-
+### Config options
+#### alignChildren - number
+Where to align the element within its parent's width/height depending on layout type. Setting it to 0 aligns left/top, 0.5 centres the element, and 1 aligns right/bottom. Must be between 0 and 1. Default value is 0.
 ## (V/H)LayoutForEach
 The LayoutForEach elements extend the normal Layout elements, but dynamically generate their children.
 ### Methods
@@ -26,7 +28,8 @@ Only applies if type is `foreach`. The state value to iterate over.<br>
 Only applies if type is `executeNTimes`. The number of times to call the generator function.<br>
 #### calculateEveryNFrames - number [no state]
 How often child elements should be generated. This should be set higher when generating a large amount of elements, as calculating every frame may reduce performance. Setting it to -1 means child elements will only be generated when `LayoutForEach:CreateElements` is manually called.
-
+#### alignChildren - number
+Where to align the element within its parent's width/height depending on layout type. Setting it to 0 aligns left/top, 0.5 centres the element, and 1 aligns right/bottom. Must be between 0 and 1. Default value is 0.
 ## Text
 Renders some text.
 ### Config options
