@@ -174,3 +174,11 @@ local container = Gui:AddElement(gusgui.Elements.VLayout({
 local dialogueBox = YOUR DIALOGUE BOX
 container:AddChild(dialogueBox)
 ```
+## Event listeners
+GUSGUI has multiple event listeners which can be attached to elements.
+### onHover(element: GuiElement, state: GuiState)
+Executed every frame when the element is being hovered over.
+### onBeforeRender(element: GuiElement, state: GuiState)
+Executed before the element starts rendering.
+### onAfterRender(element: GuiElement, state: GuiState) 
+Executed after the element has finished rendering.
