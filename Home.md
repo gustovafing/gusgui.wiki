@@ -74,13 +74,13 @@ Calculates `a * b`.
 #### Gui:StateDivide(a: StateTable | number, b: StateTable | number)
 Calculates `a / b`.
 #### Gui:ParentWidth(type: "inner" | "total")
-Get the width of the elements parent. `type = "inner"` gets the inner width (only the content), while `type = total` gets the full width with padding.
+Get the width of the elements parent. `type = "inner"` gets the inner width (only the content), while `type = "total"` gets the full width with padding.
 #### Gui:ParentHeight(type: "inner" | "total")
-Get the height of the elements parent. `type = "inner"` gets the inner height (only the content), while `type = total` gets the full height with padding.
+Get the height of the elements parent. `type = "inner"` gets the inner height (only the content), while `type = "total"` gets the full height with padding.
 #### Gui:ElemWidth(type: "inner" | "total")
-Get the elements width. `type = "inner"` gets the inner width (only the content), while `type = total` gets the full width with padding.
+Get the elements width. `type = "inner"` gets the inner width (only the content), while `type = "total"` gets the full width with padding.
 #### Gui:ElemHeight(type: "inner" | "total")
-Get the elements height. `type = "inner"` gets the inner height (only the content), while `type = total` gets the full height with padding.
+Get the elements height. `type = "inner"` gets the inner height (only the content), while `type = "total"` gets the full height with padding.
 ### Binding an element property to GUI state or to a global value.
 This code binds the text in an element to GUI state, allowing any element in the GUI to access and change it, and binds the drawBorder value to a global value.
 ```lua
