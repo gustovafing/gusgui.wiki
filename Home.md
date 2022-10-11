@@ -132,7 +132,7 @@ To centre an element in its parent, calculate the margin values using `ParentWid
 gusgui.Elements.VLayout({
     drawBorder = true,
     drawBackground = true,
-    overrideWidth = 100, -- This layout has a width of 50, so we want to centre its children.
+    overrideWidth = 100, -- This layout has a width of 100, so we want to centre its children.
     children = {gusgui.Elements.Text({
         value = "Some text",
         drawBorder = true,
@@ -150,7 +150,7 @@ To centre an element in its parent, calculate the margin values using `ParentHei
 gusgui.Elements.HLayout({
     drawBorder = true,
     drawBackground = true,
-    overrideHeight = 100, -- This layout has a height of 50, so we want to centre its children.
+    overrideHeight = 100, -- This layout has a height of 100, so we want to centre its children.
     children = {gusgui.Elements.Text({
         value = "Some text",
         drawBorder = true,
