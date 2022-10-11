@@ -163,3 +163,14 @@ gusgui.Elements.HLayout({
 })
 ```
 ### Creating a dialogue box in the centre of the screen.
+To create a dialogue box in the centre of the screen, create a container layout that uses the ScreenWidth/Height state: 
+```lua 
+local container = Gui:AddElement(gusgui.Elements.VLayout({
+    overrideWidth = Gui:ScreenWidth(),
+    overrideHeight = Gui:ScreenHeight(),
+    horizontalAlign = 0.5,
+    verticalAlign = 0.5
+}))
+local dialogueBox = YOUR DIALOGUE BOX
+container:AddChild(dialogueBox)
+```
