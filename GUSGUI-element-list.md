@@ -40,9 +40,9 @@ Displays an image.
 ### Config options
 #### src - string
 Src is the filepath of the image.<br>
-#### scaleX - string
+#### scaleX - number
 The image width will be scaled to this value. Default value is 1.<br>
-#### scaleY - string
+#### scaleY - number
 The image height will be scaled to this value. Default value is 1.<br>
 ## Button
 Displays a button.
@@ -58,9 +58,9 @@ Displays a image that acts as a button.
 The function to be called when the image is clicked. Is called with two args: The element, and GUI state.<br>
 #### src - string
 Src is the filepath of the image.<br>
-#### scaleX - string
+#### scaleX - number
 The image width will be scaled to this value. Default value is 1.<br>
-#### scaleY - string
+#### scaleY - number
 The image height will be scaled to this value. Default value is 1.<br>
 ## Checkbox
 Displays a checkbox.
