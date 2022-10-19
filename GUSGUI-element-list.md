@@ -84,7 +84,9 @@ The height of the ProgressBar. Default value is 10. **NOTE: Actual height is `he
 #### value - number
 The current value of the progress bar. Must be between 0 and 100. Default value is 100.<br>
 #### barColour - [green | blue | yellow | white]
-The colour of the progress bar. Default value is green.
+The colour of the progress bar. Default value is green. Is optional if customBarColourPath is specified.
+#### customBarColourPath - string
+A path to a nine piece that can be used as the bar colour. Must be a 9x9 image, with the middle 3x3 filled in with the desired colour. All other pixels must be transparent. Is optional if barColour is specified.
 ## Slider
 Display a slider for numerical input.
 ### Properties
