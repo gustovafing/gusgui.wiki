@@ -85,6 +85,7 @@ Get the height of the elements parent. `type = "inner"` gets the inner height (o
 Get the elements width. `type = "inner"` gets the inner width (only the content), while `type = "total"` gets the full width with padding.
 #### Gui:ElemHeight(type: "inner" | "total")
 Get the elements height. `type = "inner"` gets the inner height (only the content), while `type = "total"` gets the full height with padding.
+#### NOTE - ParentWidth/Height and ElemWidth/Height can cause infinite recursion if used incorrectly.
 ### Binding an element property to GUI state or to a global value.
 This code binds the text in an element to GUI state, allowing any element in the GUI to access and change it, and binds the drawBorder value to a global value.
 ```lua
