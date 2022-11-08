@@ -24,7 +24,7 @@ Setting type to `executeNTimes` creates N amount of elements by calling the gene
 Func is the generator function called to generate each element. It must return a GUI element.<br>
 #### stateVal - string [no state]
 Only applies if type is `foreach`. The state value to iterate over.<br>
-#### numTimes - number [no state]
+#### numTimes - number
 Only applies if type is `executeNTimes`. The number of times to call the generator function.<br>
 #### calculateEveryNFrames - number [no state]
 How often child elements should be generated. This should be set higher when generating a large amount of elements, as calculating every frame may reduce performance. Setting it to -1 means child elements will only be generated when `LayoutForEach:CreateElements` is manually called.
