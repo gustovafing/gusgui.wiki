@@ -90,7 +90,7 @@ A path to a nine piece that can be used as the bar colour. Must be a 9x9 image, 
 ## Slider
 Display a slider for numerical input.
 ### Properties
-#### value - bool
+#### value - number
 The current value of the slider.<br>
 ### Config options
 #### min - number
@@ -107,7 +107,7 @@ The function to be called when value is changed. Is called with two args: The el
 Allows for input of text. Input works when the mouse is hovering over the input box. <br>
 **NOTE: Is slightly buggy, but this can't be fixed**
 ### Properties
-#### value - bool
+#### value - string
 The current text inputted.<br>
 ### Config options
 #### width - number
