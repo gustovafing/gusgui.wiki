@@ -6,6 +6,7 @@
 ## Creating an empty GUSGUI instance
 To create a new GUI instance, import gusgui and run `gusgui.Create()`. `gusgui.Create()` returns a **[GUSGUI instance](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-instance-reference)**. The `Gui:Render()` function must be called once per frame, so should be placed in the `OnWorldPostUpdate` function.
  ```lua
+dofile_once("mods/YOUR-MOD-ID/PATH-TO-GUSGUI/gusgui.lua").init("mods/YOUR-MOD-ID/PATH-TO-GUSGUI")
 local gusgui = dofile_once("mods/MOD-ID/PATH-TO-GUSGUI/Gui.lua")
 local Gui = gusgui.Create()
 function OnWorldPostUpdate()
