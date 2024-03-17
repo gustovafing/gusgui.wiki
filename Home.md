@@ -1,3 +1,4 @@
+# DOCS OUTDATED AND WILL BE REWRITTEN
 **GUSGUI is a GUI framework for Noita, with properties and behaviors similar to HTML and CSS, and with rendering like the [CSS box model](https://www.geeksforgeeks.org/css-box-model/).**
 
 **[GUSGUI instance reference](https://github.com/ofoxsmith/gusgui/wiki/GUSGUI-instance-reference)** lists the methods and properties of a GUI instance.<br>
